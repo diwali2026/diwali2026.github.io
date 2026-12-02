@@ -1,482 +1,521 @@
 {
-  "last_updated_ist": "19 November 2026, 1:19 PM IST",
-  "last_updated_iso": "2026-11-19T13:19:23.993052+05:30",
-  "source": "X API via MCP (search_posts_all, get_posts_by_ids, get_trends_by_woeid, search_news)",
-  "trends_note": "India trends at curation time (19 Nov) had moved on from Diwali (International Men's Day and cricket were trending); the hashtags below keep this season's Diwali tags and add Dev Deepavali / Kartik Purnima ahead of 24 Nov in Varanasi. Engagement counts refreshed on 19 Nov.",
-  "hashtags": [
-    {
-      "tag": "HappyDiwali",
-      "q": "%23HappyDiwali"
-    },
-    {
-      "tag": "Diwali",
-      "q": "%23Diwali"
-    },
-    {
-      "tag": "Diwali2026",
-      "q": "%23Diwali2026"
-    },
-    {
-      "tag": "Deepavali",
-      "q": "%23Deepavali"
-    },
-    {
-      "tag": "HappyDeepavali",
-      "q": "%23HappyDeepavali"
-    },
-    {
-      "tag": "FestivalOfLights",
-      "q": "%23FestivalOfLights"
-    },
-    {
-      "tag": "DevDeepavali",
-      "q": "%23DevDeepavali"
-    },
-    {
-      "tag": "KartikPurnima",
-      "q": "%23KartikPurnima"
-    }
-  ],
-  "news_stories": [
-    {
-      "title": "Diwali 2026 Celebrations Glow with Family Rituals and Shared Joy",
-      "url": "https://x.com/i/trending/2120255087109169214"
-    },
-    {
-      "title": "Chennai's Diwali Fireworks Light Up Skyline in Drone Footage",
-      "url": "https://x.com/i/trending/2119668131836858859"
-    },
-    {
-      "title": "India Celebrates Bhai Dooj with Sibling Bonds and Tilak Rituals",
-      "url": "https://x.com/i/trending/2120012227528839404"
-    },
-    {
-      "title": "Gujaratis Celebrate Labh Panchami with Prayers for Prosperity",
-      "url": "https://x.com/i/trending/2121433487601520931"
-    },
-    {
-      "title": "BTS V Joins Indian Fans in Diwali Celebrations on Weverse",
-      "url": "https://x.com/i/trending/2119284196522811775"
-    }
-  ],
-  "posts": [
-    {
-      "id": "2119292279349514529",
-      "url": "https://x.com/tarak9999/status/2119292279349514529",
-      "username": "tarak9999",
-      "name": "Jr NTR",
-      "text": "మీకు, మీ కుటుంబ సభ్యులకు దీపావళి శుభాకాంక్షలు. Wishing you all a very Happy Diwali.",
-      "created_at": "2026-11-08T04:53:48.000Z",
-      "likes": 41311,
-      "retweets": 7664,
-      "has_media": false,
-      "note": "Telugu star Jr NTR's Diwali wishes for every family",
-      "celebrity": true
-    },
-    {
-      "id": "2119278740215582787",
-      "url": "https://x.com/tim_cook/status/2119278740215582787",
-      "username": "tim_cook",
-      "name": "Tim Cook",
-      "text": "Happy Diwali to everyone celebrating around the world! May the light of this festival brighten your year ahead. Shot on iPhone 18 Pro Max by Gursimran Basra. https://t.co/Np87gNGxg0",
-      "created_at": "2026-11-08T04:00:00.000Z",
-      "likes": 40900,
-      "retweets": 2180,
-      "has_media": true,
-      "note": "Apple CEO Tim Cook's worldwide Diwali greeting",
-      "celebrity": true
-    },
-    {
-      "id": "2119334818844692843",
-      "url": "https://x.com/alluarjun/status/2119334818844692843",
-      "username": "alluarjun",
-      "name": "Allu Arjun",
-      "text": "Happy Diwali to each and everyone of you. 🪔 https://t.co/GoGz6gQaCI",
-      "created_at": "2026-11-08T07:42:50.000Z",
-      "likes": 34524,
-      "retweets": 3083,
-      "has_media": true,
-      "note": "Telugu star Allu Arjun wishes everyone a Happy Diwali",
-      "celebrity": true
-    },
-    {
-      "id": "2119333244143571062",
-      "url": "https://x.com/AlwaysRamCharan/status/2119333244143571062",
-      "username": "AlwaysRamCharan",
-      "name": "Ram Charan",
-      "text": "Wishing you all a very Happy Diwali 🪔❤️\n\nMay this festival bring happiness, peace, and prosperity to you and your loved ones. \n\nHave a safe and beautiful Diwali ✨",
-      "created_at": "2026-11-08T07:36:35.000Z",
-      "likes": 33265,
-      "retweets": 4323,
-      "has_media": false,
-      "note": "Telugu star Ram Charan's warm Diwali wishes for every family",
-      "celebrity": true
-    },
-    {
-      "id": "2119421175126503754",
-      "url": "https://x.com/WhoSunilGrover/status/2119421175126503754",
-      "username": "WhoSunilGrover",
-      "name": "Sunil Grover",
-      "text": "Happy Diwali to all. Love and light. 🌼🌸🌺🙏❤️ https://t.co/bOsE4VBbfm",
-      "created_at": "2026-11-08T13:25:59.000Z",
-      "likes": 29758,
-      "retweets": 1069,
-      "has_media": true,
-      "note": "Comedian-actor Sunil Grover sends love and light",
-      "celebrity": true
-    },
-    {
-      "id": "2119412748622979143",
-      "url": "https://x.com/sachin_rt/status/2119412748622979143",
-      "username": "sachin_rt",
-      "name": "Sachin Tendulkar",
-      "text": "Diwali drive with Bouncer who doesn't want to leave the car 🐶🚗\n\nWishing you and your families a very happy Diwali 🪔 https://t.co/bkuDkaM7aR",
-      "created_at": "2026-11-08T12:52:30.000Z",
-      "likes": 21527,
-      "retweets": 814,
-      "has_media": true,
-      "note": "Sachin Tendulkar's Diwali drive with his dog Bouncer",
-      "celebrity": true
-    },
-    {
-      "id": "2119421752988332512",
-      "url": "https://x.com/TheDeverakonda/status/2119421752988332512",
-      "username": "TheDeverakonda",
-      "name": "Vijay Deverakonda",
-      "text": "When you find a way to do GOMA (Homam) in Japan on Happy DIWALI ❤️\n\nSending you all lots of love, biggest hugs and Diwali wishes to you and all your families from the Deverakonda family ❤️ https://t.co/g5lQmjlGtI",
-      "created_at": "2026-11-08T13:28:17.000Z",
-      "likes": 15411,
-      "retweets": 802,
-      "has_media": true,
-      "note": "Vijay Deverakonda's family Diwali wishes after a homam in Japan",
-      "celebrity": true
-    },
-    {
-      "id": "2119441820224807067",
-      "url": "https://x.com/NameisNani/status/2119441820224807067",
-      "username": "NameisNani",
-      "name": "Nani",
-      "text": "Happy Diwali everyone ♥️\n\nమీకు, మీ కుటుంబ సభ్యులకు దీపావళి శుభాకాంక్షలు! 🪔",
-      "created_at": "2026-11-08T14:48:01.000Z",
-      "likes": 14715,
-      "retweets": 703,
-      "has_media": false,
-      "note": "Telugu star Nani's Diwali wishes in Telugu and English",
-      "celebrity": true
-    },
-    {
-      "id": "2120133976841183591",
-      "url": "https://x.com/shetty_rishab/status/2120133976841183591",
-      "username": "shetty_rishab",
-      "name": "Rishab Shetty",
-      "text": "Celebrating Deepavali with beautiful moments, bright lights and lots of love. ❤️\n\nMay this festival bring joy, peace and happiness into every home.\nWishing everyone a very happy Deepavali.🪔🎇\n\nನಾಡಿನ ಸಮಸ್ತ ಜನತೆಗೆ ದೀಪಾವಳಿಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು! 🪔\n\n#HappyDiwali #HappyDeepavali https://t.co/S6AF2ZOQBT",
-      "created_at": "2026-11-10T12:38:24.000Z",
-      "likes": 14112,
-      "retweets": 675,
-      "has_media": true,
-      "note": "Kantara star Rishab Shetty's Deepavali wishes in Kannada",
-      "celebrity": true
-    },
-    {
-      "id": "2119347346765222249",
-      "url": "https://x.com/Siva_Kartikeyan/status/2119347346765222249",
-      "username": "Siva_Kartikeyan",
-      "name": "Sivakarthikeyan",
-      "text": "அனைவருக்கும் இனிய தீபாவளி நல்வாழ்த்துகள் 😊❤️\n\n#Seyon #HappyDiwali https://t.co/jrn2TgFLsV",
-      "created_at": "2026-11-08T08:32:37.000Z",
-      "likes": 11841,
-      "retweets": 1277,
-      "has_media": true,
-      "note": "Tamil star Sivakarthikeyan's Deepavali greetings",
-      "celebrity": true
-    },
-    {
-      "id": "2119716446876160297",
-      "url": "https://x.com/ananyapandayy/status/2119716446876160297",
-      "username": "ananyapandayy",
-      "name": "Ananya Panday",
-      "text": "I know these are very proper pictures but I really did have the best Diwali ever 🥰✨️ https://t.co/SBdAOsIzju",
-      "created_at": "2026-11-09T08:59:18.000Z",
-      "likes": 9247,
-      "retweets": 416,
-      "has_media": true,
-      "note": "Ananya Panday on having the best Diwali ever",
-      "celebrity": true
-    },
-    {
-      "id": "2119439587949068613",
-      "url": "https://x.com/yuzi_chahal/status/2119439587949068613",
-      "username": "yuzi_chahal",
-      "name": "Yuzvendra Chahal",
-      "text": "Happy Diwali 🪔 https://t.co/tpinCV6YaY",
-      "created_at": "2026-11-08T14:39:09.000Z",
-      "likes": 8315,
-      "retweets": 151,
-      "has_media": true,
-      "note": "Cricketer Yuzvendra Chahal's Happy Diwali",
-      "celebrity": true
-    },
-    {
-      "id": "2119481909847953416",
-      "url": "https://x.com/ChennaiIPL/status/2119481909847953416",
-      "username": "ChennaiIPL",
-      "name": "Chennai Super Kings",
-      "text": "Diwali is never complete without THALA DIWALI! 😍✨ \n\n#WhistlePodu #HappyDiwali \n📸 : Sakshi Singh https://t.co/8IaTdMxJLy",
-      "created_at": "2026-11-08T17:27:20.000Z",
-      "likes": 26769,
-      "retweets": 1700,
-      "has_media": true,
-      "note": "CSK's 'Thala Diwali' family photo",
-      "celebrity": false
-    },
-    {
-      "id": "2119437651837321551",
-      "url": "https://x.com/ChennaiIPL/status/2119437651837321551",
-      "username": "ChennaiIPL",
-      "name": "Chennai Super Kings",
-      "text": "Welcome to our Diwali party!✨\n\n#WhistlePodu #SuperDiwali https://t.co/G29bbeL6kp",
-      "created_at": "2026-11-08T14:31:28.000Z",
-      "likes": 10563,
-      "retweets": 416,
-      "has_media": true,
-      "note": "CSK welcomes fans to their Diwali party",
-      "celebrity": false
-    },
-    {
-      "id": "2119135297644703751",
-      "url": "https://x.com/RCBTweets/status/2119135297644703751",
-      "username": "RCBTweets",
-      "name": "Royal Challengers Bengaluru",
-      "text": "𝐃𝐞𝐞𝐩𝐚𝐯𝐚𝐥𝐢 𝐇𝐚𝐛𝐛𝐚𝐝𝐚 𝐇𝐚𝐫𝐝𝐢𝐤𝐚 𝐒𝐡𝐮𝐛𝐡𝐚𝐬𝐡𝐚𝐲𝐚𝐠𝐚𝐥𝐮! 🙏❤️‍🔥\n\n#PlayBold #ನಮ್ಮRCB",
-      "created_at": "2026-11-07T18:30:01.000Z",
-      "likes": 10458,
-      "retweets": 673,
-      "has_media": false,
-      "note": "RCB's Deepavali greetings in Kannada",
-      "celebrity": false
-    },
-    {
-      "id": "2119347974920942041",
-      "url": "https://x.com/ChennaiIPL/status/2119347974920942041",
-      "username": "ChennaiIPL",
-      "name": "Chennai Super Kings",
-      "text": "To all those who are away from home this Diwali and couldn't spend the day with your families, here's our wish to you!\n\nYou belong to the Yellove family, wherever you go! 💛\n\nHappy Diwali and the sweetest hugs to you! 🫂✨ \n\n#HappyDiwali",
-      "created_at": "2026-11-08T08:35:07.000Z",
-      "likes": 9182,
-      "retweets": 536,
-      "has_media": false,
-      "note": "CSK sends hugs to everyone away from home this Diwali",
-      "celebrity": false
-    },
-    {
-      "id": "2119240991160869236",
-      "url": "https://x.com/mipaltan/status/2119240991160869236",
-      "username": "mipaltan",
-      "name": "Mumbai Indians",
-      "text": "Our #OneFamily wishes you a Diwali full of light, love, and happiness! 🪔💙\n\nWhat's your Outfit Of The Day? ✨ https://t.co/pUo0M57leu",
-      "created_at": "2026-11-08T01:30:00.000Z",
-      "likes": 9157,
-      "retweets": 584,
-      "has_media": true,
-      "note": "Mumbai Indians' festive outfit-of-the-day wishes",
-      "celebrity": false
-    },
-    {
-      "id": "2119460133147447587",
-      "url": "https://x.com/RCBTweets/status/2119460133147447587",
-      "username": "RCBTweets",
-      "name": "Royal Challengers Bengaluru",
-      "text": "Deepavali night. ✨\nನಮ್ಮ Chinnaswamy. 🏟️\n“Kohli ko bowling do” chants. 🗣️\n\nPeak memory 🥹 https://t.co/DwM6hibyGI",
-      "created_at": "2026-11-08T16:00:48.000Z",
-      "likes": 9034,
-      "retweets": 396,
-      "has_media": true,
-      "note": "RCB remembers a Deepavali night at Chinnaswamy",
-      "celebrity": false
-    },
-    {
-      "id": "2119831350505005497",
-      "url": "https://x.com/ChennaiIPL/status/2119831350505005497",
-      "username": "ChennaiIPL",
-      "name": "Chennai Super Kings",
-      "text": "Scenes from Diwali ‘26! ✨🪔\n\n#WhistlePodu #SuperDiwali https://t.co/piMVbDt9fs",
-      "created_at": "2026-11-09T16:35:53.000Z",
-      "likes": 8468,
-      "retweets": 219,
-      "has_media": true,
-      "note": "CSK's scenes from Diwali '26",
-      "celebrity": false
-    },
-    {
-      "id": "2119256091360199157",
-      "url": "https://x.com/BCCI/status/2119256091360199157",
-      "username": "BCCI",
-      "name": "BCCI",
-      "text": "Here's wishing everyone a very happy Diwali 🪔\n\n#TeamIndia https://t.co/srZ20GPf6s",
-      "created_at": "2026-11-08T02:30:00.000Z",
-      "likes": 7025,
-      "retweets": 362,
-      "has_media": true,
-      "note": "BCCI and Team India wish everyone a happy Diwali",
-      "celebrity": false
-    },
-    {
-      "id": "2119252566026658246",
-      "url": "https://x.com/Amul_Coop/status/2119252566026658246",
-      "username": "Amul_Coop",
-      "name": "Amul.coop",
-      "text": "Amul Topical: Wishing everyone a happy Diwali https://t.co/UQLTHNPuQ4",
-      "created_at": "2026-11-08T02:16:00.000Z",
-      "likes": 4303,
-      "retweets": 255,
-      "has_media": true,
-      "note": "Amul's classic topical wishes everyone a happy Diwali",
-      "celebrity": false
-    },
-    {
-      "id": "2119271190699131201",
-      "url": "https://x.com/DelhiCapitals/status/2119271190699131201",
-      "username": "DelhiCapitals",
-      "name": "Delhi Capitals",
-      "text": "Dilliwalon ki taraf se Shubh Deepavali! 💙❤️ https://t.co/NJ2ktXAQON",
-      "created_at": "2026-11-08T03:30:00.000Z",
-      "likes": 3022,
-      "retweets": 94,
-      "has_media": true,
-      "note": "Delhi Capitals' Shubh Deepavali greeting for the city",
-      "celebrity": false
-    },
-    {
-      "id": "2117131617147998615",
-      "url": "https://x.com/SGinIndia/status/2117131617147998615",
-      "username": "SGinIndia",
-      "name": "Singapore in India",
-      "text": "Singapore is all decked out to welcome #Deepavali #Diwali. Share your Diwali pictures with us. 🥳HC Wong\n#Deepavali2026 #Diwali2026\n📷: @asiaonecom @LTAsg https://t.co/raEXd0BC6X",
-      "created_at": "2026-11-02T05:48:06.000Z",
-      "likes": 2869,
-      "retweets": 331,
-      "has_media": true,
-      "note": "Singapore's festive Deepavali decorations",
-      "celebrity": false
-    },
-    {
-      "id": "2119440289551302983",
-      "url": "https://x.com/RCBTweets/status/2119440289551302983",
-      "username": "RCBTweets",
-      "name": "Royal Challengers Bengaluru",
-      "text": "If RCB players were mithai, who’d be which? 🤔🍮\n\nIt’s Diwali and Venky Iyer has his answers. 👀\n\nThis is Emmvee presents RCB Shorts.\n\n#PlayBold #ನಮ್ಮRCB https://t.co/zXCrC7cZNL",
-      "created_at": "2026-11-08T14:41:56.000Z",
-      "likes": 1866,
-      "retweets": 63,
-      "has_media": true,
-      "note": "RCB imagines its players as Diwali mithai",
-      "celebrity": false
-    },
-    {
-      "id": "2120401982104236278",
-      "url": "https://x.com/rajasthanroyals/status/2120401982104236278",
-      "username": "rajasthanroyals",
-      "name": "Rajasthan Royals",
-      "text": "Happy Bhai Dooj 💗😛 https://t.co/aooW4jbw3V",
-      "created_at": "2026-11-11T06:23:22.000Z",
-      "likes": 1422,
-      "retweets": 33,
-      "has_media": true,
-      "note": "Rajasthan Royals' playful Happy Bhai Dooj",
-      "celebrity": false
-    },
-    {
-      "id": "2119802399783346260",
-      "url": "https://x.com/PrimeVideoIN/status/2119802399783346260",
-      "username": "PrimeVideoIN",
-      "name": "prime video IN",
-      "text": "diwali inspo moodbord 🫰\n\n#MaheshBabu #MrunalThakur https://t.co/3QjkArgasA",
-      "created_at": "2026-11-09T14:40:50.000Z",
-      "likes": 1389,
-      "retweets": 203,
-      "has_media": true,
-      "note": "Prime Video's Diwali inspo moodboard",
-      "celebrity": false
-    },
-    {
-      "id": "2119733248603607549",
-      "url": "https://x.com/PunjabKingsIPL/status/2119733248603607549",
-      "username": "PunjabKingsIPL",
-      "name": "Punjab Kings",
-      "text": "Sadde shers di Diwali wali jhalak 🪔😍 https://t.co/OIwEEb5FWU",
-      "created_at": "2026-11-09T10:06:03.000Z",
-      "likes": 1211,
-      "retweets": 30,
-      "has_media": true,
-      "note": "Punjab Kings' Diwali glimpses",
-      "celebrity": false
-    },
-    {
-      "id": "2119407084244779403",
-      "url": "https://x.com/gujarat_titans/status/2119407084244779403",
-      "username": "gujarat_titans",
-      "name": "Gujarat Titans",
-      "text": "Rangoli ma Shubman, Diwali ma શુભ શુકન! 💙🪔 https://t.co/rCfouqBPzg",
-      "created_at": "2026-11-08T12:30:00.000Z",
-      "likes": 261,
-      "retweets": 21,
-      "has_media": true,
-      "note": "Gujarat Titans' Diwali rangoli",
-      "celebrity": false
-    },
-    {
-      "id": "2119424946321621121",
-      "url": "https://x.com/LucknowIPL/status/2119424946321621121",
-      "username": "LucknowIPL",
-      "name": "Lucknow Super Giants",
-      "text": "UP ki Diwali tabhi khaas, jab khushiyon mein ho sabka saath ❤️ 🪔 https://t.co/fLXqByjpTY",
-      "created_at": "2026-11-08T13:40:58.000Z",
-      "likes": 103,
-      "retweets": 5,
-      "has_media": true,
-      "note": "Lucknow Super Giants' UP-style Diwali wishes",
-      "celebrity": false
-    },
-    {
-      "id": "2122657183154467260",
-      "url": "https://x.com/uptourismgov/status/2122657183154467260",
-      "username": "uptourismgov",
-      "name": "UP Tourism",
-      "text": "7 DAYS TO GO FOR DEV DEEPAWALI\n\nSoon, countless diyas will illuminate the ghats of Varanasi, turning the city into a breathtaking spectacle of light, devotion and divine grandeur.\n\n24 November 2026 | Varanasi\n\n#DevDeepawali2026 #Kashi #Varanasi #FestivalOfLights #UPTourism https://t.co/IrezwlgKRc",
-      "created_at": "2026-11-17T11:44:44.000Z",
-      "likes": 74,
-      "retweets": 56,
-      "has_media": true,
-      "note": "UP Tourism previews Dev Deepawali in Varanasi on 24 November, when thousands of diyas light the ghats",
-      "celebrity": false
-    }
-  ],
-  "platforms": [
-    {
-      "name": "Instagram",
-      "label": "#Diwali on Instagram",
-      "url": "https://www.instagram.com/explore/tags/diwali/"
-    },
-    {
-      "name": "YouTube",
-      "label": "Diwali 2026 on YouTube (upload date)",
-      "url": "https://www.youtube.com/results?search_query=Diwali+2026&sp=CAI%253D"
-    },
-    {
-      "name": "Reddit",
-      "label": "Diwali on Reddit",
-      "url": "https://www.reddit.com/search/?q=Diwali&sort=new"
-    },
-    {
-      "name": "Facebook",
-      "label": "#Diwali on Facebook",
-      "url": "https://www.facebook.com/hashtag/diwali"
-    },
-    {
-      "name": "Pinterest",
-      "label": "Diwali on Pinterest",
-      "url": "https://www.pinterest.com/search/pins/?q=Diwali"
-    }
-  ],
-  "schema_note": "Each post carries 'celebrity' (bool). Celebrity posts render first on home.html and in the 'Celebrity wishes' section on social.html."
+ "last_updated_ist": "2 December 2026, 11:55 AM IST",
+ "last_updated_iso": "2026-12-02T11:55:07+05:30",
+ "source": "X API via MCP (search_posts_all, get_posts_by_ids, get_trends_by_woeid, search_news)",
+ "trends_note": "Diwali and Dev Deepavali have passed and Diwali is no longer trending in India (2 Dec). Fresh posts since 19 Nov were mostly about Dev Deepawali in Varanasi on 24 Nov, so three family-friendly Dev Deepawali posts were added; the season's Diwali hashtags are kept. Engagement counts refreshed on 2 Dec.",
+ "hashtags": [
+  {
+   "tag": "HappyDiwali",
+   "q": "%23HappyDiwali"
+  },
+  {
+   "tag": "Diwali",
+   "q": "%23Diwali"
+  },
+  {
+   "tag": "Diwali2026",
+   "q": "%23Diwali2026"
+  },
+  {
+   "tag": "Deepavali",
+   "q": "%23Deepavali"
+  },
+  {
+   "tag": "HappyDeepavali",
+   "q": "%23HappyDeepavali"
+  },
+  {
+   "tag": "FestivalOfLights",
+   "q": "%23FestivalOfLights"
+  },
+  {
+   "tag": "DevDeepavali",
+   "q": "%23DevDeepavali"
+  },
+  {
+   "tag": "KartikPurnima",
+   "q": "%23KartikPurnima"
+  }
+ ],
+ "news_stories": [
+  {
+   "title": "Diwali 2026 Celebrations Glow with Family Rituals and Shared Joy",
+   "url": "https://x.com/i/trending/2120255087109169214"
+  },
+  {
+   "title": "Chennai's Diwali Fireworks Light Up Skyline in Drone Footage",
+   "url": "https://x.com/i/trending/2119668131836858859"
+  },
+  {
+   "title": "India Celebrates Bhai Dooj with Sibling Bonds and Tilak Rituals",
+   "url": "https://x.com/i/trending/2120012227528839404"
+  },
+  {
+   "title": "Gujaratis Celebrate Labh Panchami with Prayers for Prosperity",
+   "url": "https://x.com/i/trending/2121433487601520931"
+  },
+  {
+   "title": "BTS V Joins Indian Fans in Diwali Celebrations on Weverse",
+   "url": "https://x.com/i/trending/2119284196522811775"
+  }
+ ],
+ "posts": [
+  {
+   "id": "2119292279349514529",
+   "url": "https://x.com/tarak9999/status/2119292279349514529",
+   "username": "tarak9999",
+   "name": "Jr NTR",
+   "text": "మీకు, మీ కుటుంబ సభ్యులకు దీపావళి శుభాకాంక్షలు. Wishing you all a very Happy Diwali.",
+   "created_at": "2026-11-08T04:53:48.000Z",
+   "likes": 41329,
+   "retweets": 7668,
+   "has_media": false,
+   "note": "Telugu star Jr NTR's Diwali wishes for every family",
+   "celebrity": true
+  },
+  {
+   "id": "2119278740215582787",
+   "url": "https://x.com/tim_cook/status/2119278740215582787",
+   "username": "tim_cook",
+   "name": "Tim Cook",
+   "text": "Happy Diwali to everyone celebrating around the world! May the light of this festival brighten your year ahead. Shot on iPhone 18 Pro Max by Gursimran Basra. https://t.co/Np87gNGxg0",
+   "created_at": "2026-11-08T04:00:00.000Z",
+   "likes": 40787,
+   "retweets": 2163,
+   "has_media": true,
+   "note": "Apple CEO Tim Cook's worldwide Diwali greeting",
+   "celebrity": true
+  },
+  {
+   "id": "2119334818844692843",
+   "url": "https://x.com/alluarjun/status/2119334818844692843",
+   "username": "alluarjun",
+   "name": "Allu Arjun",
+   "text": "Happy Diwali to each and everyone of you. 🪔 https://t.co/GoGz6gQaCI",
+   "created_at": "2026-11-08T07:42:50.000Z",
+   "likes": 34528,
+   "retweets": 3072,
+   "has_media": true,
+   "note": "Telugu star Allu Arjun wishes everyone a Happy Diwali",
+   "celebrity": true
+  },
+  {
+   "id": "2119333244143571062",
+   "url": "https://x.com/AlwaysRamCharan/status/2119333244143571062",
+   "username": "AlwaysRamCharan",
+   "name": "Ram Charan",
+   "text": "Wishing you all a very Happy Diwali 🪔❤️\n\nMay this festival bring happiness, peace, and prosperity to you and your loved ones. \n\nHave a safe and beautiful Diwali ✨",
+   "created_at": "2026-11-08T07:36:35.000Z",
+   "likes": 33213,
+   "retweets": 4304,
+   "has_media": false,
+   "note": "Telugu star Ram Charan's warm Diwali wishes for every family",
+   "celebrity": true
+  },
+  {
+   "id": "2119421175126503754",
+   "url": "https://x.com/WhoSunilGrover/status/2119421175126503754",
+   "username": "WhoSunilGrover",
+   "name": "Sunil Grover",
+   "text": "Happy Diwali to all. Love and light. 🌼🌸🌺🙏❤️ https://t.co/bOsE4VBbfm",
+   "created_at": "2026-11-08T13:25:59.000Z",
+   "likes": 29725,
+   "retweets": 1062,
+   "has_media": true,
+   "note": "Comedian-actor Sunil Grover sends love and light",
+   "celebrity": true
+  },
+  {
+   "id": "2119412748622979143",
+   "url": "https://x.com/sachin_rt/status/2119412748622979143",
+   "username": "sachin_rt",
+   "name": "Sachin Tendulkar",
+   "text": "Diwali drive with Bouncer who doesn't want to leave the car 🐶🚗\n\nWishing you and your families a very happy Diwali 🪔 https://t.co/bkuDkaM7aR",
+   "created_at": "2026-11-08T12:52:30.000Z",
+   "likes": 21480,
+   "retweets": 806,
+   "has_media": true,
+   "note": "Sachin Tendulkar's Diwali drive with his dog Bouncer",
+   "celebrity": true
+  },
+  {
+   "id": "2119421752988332512",
+   "url": "https://x.com/TheDeverakonda/status/2119421752988332512",
+   "username": "TheDeverakonda",
+   "name": "Vijay Deverakonda",
+   "text": "When you find a way to do GOMA (Homam) in Japan on Happy DIWALI ❤️\n\nSending you all lots of love, biggest hugs and Diwali wishes to you and all your families from the Deverakonda family ❤️ https://t.co/g5lQmjlGtI",
+   "created_at": "2026-11-08T13:28:17.000Z",
+   "likes": 15398,
+   "retweets": 797,
+   "has_media": true,
+   "note": "Vijay Deverakonda's family Diwali wishes after a homam in Japan",
+   "celebrity": true
+  },
+  {
+   "id": "2119441820224807067",
+   "url": "https://x.com/NameisNani/status/2119441820224807067",
+   "username": "NameisNani",
+   "name": "Nani",
+   "text": "Happy Diwali everyone ♥️\n\nమీకు, మీ కుటుంబ సభ్యులకు దీపావళి శుభాకాంక్షలు! 🪔",
+   "created_at": "2026-11-08T14:48:01.000Z",
+   "likes": 14697,
+   "retweets": 697,
+   "has_media": false,
+   "note": "Telugu star Nani's Diwali wishes in Telugu and English",
+   "celebrity": true
+  },
+  {
+   "id": "2120133976841183591",
+   "url": "https://x.com/shetty_rishab/status/2120133976841183591",
+   "username": "shetty_rishab",
+   "name": "Rishab Shetty",
+   "text": "Celebrating Deepavali with beautiful moments, bright lights and lots of love. ❤️\n\nMay this festival bring joy, peace and happiness into every home.\nWishing everyone a very happy Deepavali.🪔🎇\n\nನಾಡಿನ ಸಮಸ್ತ ಜನತೆಗೆ ದೀಪಾವಳಿಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು! 🪔\n\n#HappyDiwali #HappyDeepavali https://t.co/S6AF2ZOQBT",
+   "created_at": "2026-11-10T12:38:24.000Z",
+   "likes": 14072,
+   "retweets": 668,
+   "has_media": true,
+   "note": "Kantara star Rishab Shetty's Deepavali wishes in Kannada",
+   "celebrity": true
+  },
+  {
+   "id": "2119347346765222249",
+   "url": "https://x.com/Siva_Kartikeyan/status/2119347346765222249",
+   "username": "Siva_Kartikeyan",
+   "name": "Sivakarthikeyan",
+   "text": "அனைவருக்கும் இனிய தீபாவளி நல்வாழ்த்துகள் 😊❤️\n\n#Seyon #HappyDiwali https://t.co/jrn2TgFLsV",
+   "created_at": "2026-11-08T08:32:37.000Z",
+   "likes": 11840,
+   "retweets": 1272,
+   "has_media": true,
+   "note": "Tamil star Sivakarthikeyan's Deepavali greetings",
+   "celebrity": true
+  },
+  {
+   "id": "2119716446876160297",
+   "url": "https://x.com/ananyapandayy/status/2119716446876160297",
+   "username": "ananyapandayy",
+   "name": "Ananya Panday",
+   "text": "I know these are very proper pictures but I really did have the best Diwali ever 🥰✨️ https://t.co/SBdAOsIzju",
+   "created_at": "2026-11-09T08:59:18.000Z",
+   "likes": 9199,
+   "retweets": 414,
+   "has_media": true,
+   "note": "Ananya Panday on having the best Diwali ever",
+   "celebrity": true
+  },
+  {
+   "id": "2119439587949068613",
+   "url": "https://x.com/yuzi_chahal/status/2119439587949068613",
+   "username": "yuzi_chahal",
+   "name": "Yuzvendra Chahal",
+   "text": "Happy Diwali 🪔 https://t.co/tpinCV6YaY",
+   "created_at": "2026-11-08T14:39:09.000Z",
+   "likes": 8317,
+   "retweets": 151,
+   "has_media": true,
+   "note": "Cricketer Yuzvendra Chahal's Happy Diwali",
+   "celebrity": true
+  },
+  {
+   "id": "2119481909847953416",
+   "url": "https://x.com/ChennaiIPL/status/2119481909847953416",
+   "username": "ChennaiIPL",
+   "name": "Chennai Super Kings",
+   "text": "Diwali is never complete without THALA DIWALI! 😍✨ \n\n#WhistlePodu #HappyDiwali \n📸 : Sakshi Singh https://t.co/8IaTdMxJLy",
+   "created_at": "2026-11-08T17:27:20.000Z",
+   "likes": 26688,
+   "retweets": 1686,
+   "has_media": true,
+   "note": "CSK's 'Thala Diwali' family photo",
+   "celebrity": false
+  },
+  {
+   "id": "2119437651837321551",
+   "url": "https://x.com/ChennaiIPL/status/2119437651837321551",
+   "username": "ChennaiIPL",
+   "name": "Chennai Super Kings",
+   "text": "Welcome to our Diwali party!✨\n\n#WhistlePodu #SuperDiwali https://t.co/G29bbeL6kp",
+   "created_at": "2026-11-08T14:31:28.000Z",
+   "likes": 10546,
+   "retweets": 410,
+   "has_media": true,
+   "note": "CSK welcomes fans to their Diwali party",
+   "celebrity": false
+  },
+  {
+   "id": "2119135297644703751",
+   "url": "https://x.com/RCBTweets/status/2119135297644703751",
+   "username": "RCBTweets",
+   "name": "Royal Challengers Bengaluru",
+   "text": "𝐃𝐞𝐞𝐩𝐚𝐯𝐚𝐥𝐢 𝐇𝐚𝐛𝐛𝐚𝐝𝐚 𝐇𝐚𝐫𝐝𝐢𝐤𝐚 𝐒𝐡𝐮𝐛𝐡𝐚𝐬𝐡𝐚𝐲𝐚𝐠𝐚𝐥𝐮! 🙏❤️‍🔥\n\n#PlayBold #ನಮ್ಮRCB",
+   "created_at": "2026-11-07T18:30:01.000Z",
+   "likes": 10431,
+   "retweets": 669,
+   "has_media": false,
+   "note": "RCB's Deepavali greetings in Kannada",
+   "celebrity": false
+  },
+  {
+   "id": "2119347974920942041",
+   "url": "https://x.com/ChennaiIPL/status/2119347974920942041",
+   "username": "ChennaiIPL",
+   "name": "Chennai Super Kings",
+   "text": "To all those who are away from home this Diwali and couldn't spend the day with your families, here's our wish to you!\n\nYou belong to the Yellove family, wherever you go! 💛\n\nHappy Diwali and the sweetest hugs to you! 🫂✨ \n\n#HappyDiwali",
+   "created_at": "2026-11-08T08:35:07.000Z",
+   "likes": 9157,
+   "retweets": 531,
+   "has_media": false,
+   "note": "CSK sends hugs to everyone away from home this Diwali",
+   "celebrity": false
+  },
+  {
+   "id": "2119240991160869236",
+   "url": "https://x.com/mipaltan/status/2119240991160869236",
+   "username": "mipaltan",
+   "name": "Mumbai Indians",
+   "text": "Our #OneFamily wishes you a Diwali full of light, love, and happiness! 🪔💙\n\nWhat's your Outfit Of The Day? ✨ https://t.co/pUo0M57leu",
+   "created_at": "2026-11-08T01:30:00.000Z",
+   "likes": 9127,
+   "retweets": 579,
+   "has_media": true,
+   "note": "Mumbai Indians' festive outfit-of-the-day wishes",
+   "celebrity": false
+  },
+  {
+   "id": "2119460133147447587",
+   "url": "https://x.com/RCBTweets/status/2119460133147447587",
+   "username": "RCBTweets",
+   "name": "Royal Challengers Bengaluru",
+   "text": "Deepavali night. ✨\nನಮ್ಮ Chinnaswamy. 🏟️\n“Kohli ko bowling do” chants. 🗣️\n\nPeak memory 🥹 https://t.co/DwM6hibyGI",
+   "created_at": "2026-11-08T16:00:48.000Z",
+   "likes": 9014,
+   "retweets": 393,
+   "has_media": true,
+   "note": "RCB remembers a Deepavali night at Chinnaswamy",
+   "celebrity": false
+  },
+  {
+   "id": "2119831350505005497",
+   "url": "https://x.com/ChennaiIPL/status/2119831350505005497",
+   "username": "ChennaiIPL",
+   "name": "Chennai Super Kings",
+   "text": "Scenes from Diwali ‘26! ✨🪔\n\n#WhistlePodu #SuperDiwali https://t.co/piMVbDt9fs",
+   "created_at": "2026-11-09T16:35:53.000Z",
+   "likes": 8446,
+   "retweets": 215,
+   "has_media": true,
+   "note": "CSK's scenes from Diwali '26",
+   "celebrity": false
+  },
+  {
+   "id": "2119256091360199157",
+   "url": "https://x.com/BCCI/status/2119256091360199157",
+   "username": "BCCI",
+   "name": "BCCI",
+   "text": "Here's wishing everyone a very happy Diwali 🪔\n\n#TeamIndia https://t.co/srZ20GPf6s",
+   "created_at": "2026-11-08T02:30:00.000Z",
+   "likes": 7006,
+   "retweets": 358,
+   "has_media": true,
+   "note": "BCCI and Team India wish everyone a happy Diwali",
+   "celebrity": false
+  },
+  {
+   "id": "2119252566026658246",
+   "url": "https://x.com/Amul_Coop/status/2119252566026658246",
+   "username": "Amul_Coop",
+   "name": "Amul.coop",
+   "text": "Amul Topical: Wishing everyone a happy Diwali https://t.co/UQLTHNPuQ4",
+   "created_at": "2026-11-08T02:16:00.000Z",
+   "likes": 4284,
+   "retweets": 245,
+   "has_media": true,
+   "note": "Amul's classic topical wishes everyone a happy Diwali",
+   "celebrity": false
+  },
+  {
+   "id": "2119271190699131201",
+   "url": "https://x.com/DelhiCapitals/status/2119271190699131201",
+   "username": "DelhiCapitals",
+   "name": "Delhi Capitals",
+   "text": "Dilliwalon ki taraf se Shubh Deepavali! 💙❤️ https://t.co/NJ2ktXAQON",
+   "created_at": "2026-11-08T03:30:00.000Z",
+   "likes": 3012,
+   "retweets": 90,
+   "has_media": true,
+   "note": "Delhi Capitals' Shubh Deepavali greeting for the city",
+   "celebrity": false
+  },
+  {
+   "id": "2117131617147998615",
+   "url": "https://x.com/SGinIndia/status/2117131617147998615",
+   "username": "SGinIndia",
+   "name": "Singapore in India",
+   "text": "Singapore is all decked out to welcome #Deepavali #Diwali. Share your Diwali pictures with us. 🥳HC Wong\n#Deepavali2026 #Diwali2026\n📷: @asiaonecom @LTAsg https://t.co/raEXd0BC6X",
+   "created_at": "2026-11-02T05:48:06.000Z",
+   "likes": 2858,
+   "retweets": 330,
+   "has_media": true,
+   "note": "Singapore's festive Deepavali decorations",
+   "celebrity": false
+  },
+  {
+   "id": "2119440289551302983",
+   "url": "https://x.com/RCBTweets/status/2119440289551302983",
+   "username": "RCBTweets",
+   "name": "Royal Challengers Bengaluru",
+   "text": "If RCB players were mithai, who’d be which? 🤔🍮\n\nIt’s Diwali and Venky Iyer has his answers. 👀\n\nThis is Emmvee presents RCB Shorts.\n\n#PlayBold #ನಮ್ಮRCB https://t.co/zXCrC7cZNL",
+   "created_at": "2026-11-08T14:41:56.000Z",
+   "likes": 1864,
+   "retweets": 63,
+   "has_media": true,
+   "note": "RCB imagines its players as Diwali mithai",
+   "celebrity": false
+  },
+  {
+   "id": "2120401982104236278",
+   "url": "https://x.com/rajasthanroyals/status/2120401982104236278",
+   "username": "rajasthanroyals",
+   "name": "Rajasthan Royals",
+   "text": "Happy Bhai Dooj 💗😛 https://t.co/aooW4jbw3V",
+   "created_at": "2026-11-11T06:23:22.000Z",
+   "likes": 1419,
+   "retweets": 33,
+   "has_media": true,
+   "note": "Rajasthan Royals' playful Happy Bhai Dooj",
+   "celebrity": false
+  },
+  {
+   "id": "2119802399783346260",
+   "url": "https://x.com/PrimeVideoIN/status/2119802399783346260",
+   "username": "PrimeVideoIN",
+   "name": "prime video IN",
+   "text": "diwali inspo moodbord 🫰\n\n#MaheshBabu #MrunalThakur https://t.co/3QjkArgasA",
+   "created_at": "2026-11-09T14:40:50.000Z",
+   "likes": 1385,
+   "retweets": 202,
+   "has_media": true,
+   "note": "Prime Video's Diwali inspo moodboard",
+   "celebrity": false
+  },
+  {
+   "id": "2119733248603607549",
+   "url": "https://x.com/PunjabKingsIPL/status/2119733248603607549",
+   "username": "PunjabKingsIPL",
+   "name": "Punjab Kings",
+   "text": "Sadde shers di Diwali wali jhalak 🪔😍 https://t.co/OIwEEb5FWU",
+   "created_at": "2026-11-09T10:06:03.000Z",
+   "likes": 1207,
+   "retweets": 29,
+   "has_media": true,
+   "note": "Punjab Kings' Diwali glimpses",
+   "celebrity": false
+  },
+  {
+   "id": "2123981813895012674",
+   "url": "https://x.com/ANI/status/2123981813895012674",
+   "username": "ANI",
+   "name": "ANI",
+   "text": "#WATCH | Varanasi, Uttar Pradesh: Preparations are underway at Shri Kashi Vishwanath Dhaam ahead of the Dev Deepawali festival. https://t.co/CgwnPHwuWh",
+   "created_at": "2026-11-21T03:28:20.000Z",
+   "likes": 271,
+   "retweets": 22,
+   "has_media": true,
+   "note": "Kashi Vishwanath Dhaam gets ready for Dev Deepawali",
+   "celebrity": false
+  },
+  {
+   "id": "2119407084244779403",
+   "url": "https://x.com/gujarat_titans/status/2119407084244779403",
+   "username": "gujarat_titans",
+   "name": "Gujarat Titans",
+   "text": "Rangoli ma Shubman, Diwali ma શુભ શુકન! 💙🪔 https://t.co/rCfouqBPzg",
+   "created_at": "2026-11-08T12:30:00.000Z",
+   "likes": 261,
+   "retweets": 21,
+   "has_media": true,
+   "note": "Gujarat Titans' Diwali rangoli",
+   "celebrity": false
+  },
+  {
+   "id": "2119424946321621121",
+   "url": "https://x.com/LucknowIPL/status/2119424946321621121",
+   "username": "LucknowIPL",
+   "name": "Lucknow Super Giants",
+   "text": "UP ki Diwali tabhi khaas, jab khushiyon mein ho sabka saath ❤️ 🪔 https://t.co/fLXqByjpTY",
+   "created_at": "2026-11-08T13:40:58.000Z",
+   "likes": 101,
+   "retweets": 5,
+   "has_media": true,
+   "note": "Lucknow Super Giants' UP-style Diwali wishes",
+   "celebrity": false
+  },
+  {
+   "id": "2122657183154467260",
+   "url": "https://x.com/uptourismgov/status/2122657183154467260",
+   "username": "uptourismgov",
+   "name": "UP Tourism",
+   "text": "7 DAYS TO GO FOR DEV DEEPAWALI\n\nSoon, countless diyas will illuminate the ghats of Varanasi, turning the city into a breathtaking spectacle of light, devotion and divine grandeur.\n\n24 November 2026 | Varanasi\n\n#DevDeepawali2026 #Kashi #Varanasi #FestivalOfLights #UPTourism https://t.co/IrezwlgKRc",
+   "created_at": "2026-11-17T11:44:44.000Z",
+   "likes": 50,
+   "retweets": 32,
+   "has_media": true,
+   "note": "UP Tourism previews Dev Deepawali in Varanasi on 24 November, when thousands of diyas light the ghats",
+   "celebrity": false
+  },
+  {
+   "id": "2125131051206840801",
+   "url": "https://x.com/DDNewslive/status/2125131051206840801",
+   "username": "DDNewslive",
+   "name": "DD News",
+   "text": "#LiveAt11 | Varanasi is set to celebrate Dev Deepawali in grand style on Kartik Purnima, with 1.1 million diyas illuminating 84 ghats, riverbanks and 103 kunds along the Ganga. The celebrations will feature Ganga Aarti, 3D projection mapping and a laser show at Chet Singh Fort, along with a spectacular display by 2,100 drones showcasing Indian culture and mythology. An estimated 1–1.5 million devotees and tourists are expected to attend. Watch the spectacular celebrations of Dev Deepawali in Kashi on Doordarshan.\n\n#DevDeepawali #Varanasi #Kashi #KartikPurnima\n#11बजेLive #11बजेLiveOnDD",
+   "created_at": "2026-11-24T07:35:00.000Z",
+   "likes": 16,
+   "retweets": 1,
+   "has_media": true,
+   "note": "1.1 million diyas, Ganga Aarti and a 2,100-drone show for Dev Deepawali in Varanasi",
+   "celebrity": false
+  },
+  {
+   "id": "2125458710071791842",
+   "url": "https://x.com/DDNewslive/status/2125458710071791842",
+   "username": "DDNewslive",
+   "name": "DD News",
+   "text": "Kashi witnessed a spectacular celebration of faith and devotion as countless diyas illuminated its sacred ghats on Dev Deepawali.\n\nThe radiant glow of lamps, the spiritual fervour and the grandeur of the celebrations transformed Varanasi into a breathtaking spectacle, reflecting the city's timeless connection with Mahadev.\n\n#DevDeepawali2026 #Kashi #AlaukikDevDeepawali #KashiGlows",
+   "created_at": "2026-11-25T05:17:00.000Z",
+   "likes": 4,
+   "retweets": 2,
+   "has_media": true,
+   "note": "Countless diyas light up the ghats of Kashi on Dev Deepawali night",
+   "celebrity": false
+  }
+ ],
+ "platforms": [
+  {
+   "name": "Instagram",
+   "label": "#Diwali on Instagram",
+   "url": "https://www.instagram.com/explore/tags/diwali/"
+  },
+  {
+   "name": "YouTube",
+   "label": "Diwali 2026 on YouTube (upload date)",
+   "url": "https://www.youtube.com/results?search_query=Diwali+2026&sp=CAI%253D"
+  },
+  {
+   "name": "Reddit",
+   "label": "Diwali on Reddit",
+   "url": "https://www.reddit.com/search/?q=Diwali&sort=new"
+  },
+  {
+   "name": "Facebook",
+   "label": "#Diwali on Facebook",
+   "url": "https://www.facebook.com/hashtag/diwali"
+  },
+  {
+   "name": "Pinterest",
+   "label": "Diwali on Pinterest",
+   "url": "https://www.pinterest.com/search/pins/?q=Diwali"
+  }
+ ],
+ "schema_note": "Each post carries 'celebrity' (bool). Celebrity posts render first on home.html and in the 'Celebrity wishes' section on social.html."
 }
